@@ -1,5 +1,5 @@
 import { Hono } from "hono";
-import { tiny } from "tinytools";
+import { tiny, transparent } from "tinytools";
 import { compareApp } from "./compare.tsx";
 
 performance.mark("startup:importsComplete");
@@ -131,6 +131,8 @@ const IncrementButton = async (props: { value: number | string }) => {
     </button>
   );
 };
+// Its row styles it: its markup counts as the row's.
+transparent(IncrementButton);
 
 app.get("/", async (c) => {
   const { fn, styled, signal } = await tiny.imports(
