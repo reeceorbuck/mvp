@@ -5,8 +5,8 @@
     "measure": "deno run -A measure.ts --none"
   },
   "imports": {
-    "tinytools": "jsr:@tinytools/hono-tools@0.1.57",
-    "hono": "jsr:@hono/hono@^4.13.22"
+    "tinytools": "jsr:@tinytools/hono-tools@0.1.59",
+    "hono": "npm:hono@^5.0.5"
   },
   "compilerOptions": {
     "jsx": "precompile",
